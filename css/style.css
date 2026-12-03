@@ -2009,7 +2009,8 @@ body.nav-open .site-header.is-scrolled {
   place-items: center;
   background: radial-gradient(ellipse at center, #0f1a26 0%, #04080d 70%);
 }
-.division-media--logo img { width: auto; height: 68%; object-fit: contain; }
+.division-media--logo { position: relative; }
+.division-media--logo img { position: absolute; inset: 14% 0; margin: auto; width: 100%; height: 72%; object-fit: contain; }
 .division-card:hover .division-media--logo img { transform: none; }
 
 /* Comfast partner mentions */
@@ -2023,6 +2024,8 @@ body.nav-open .site-header.is-scrolled {
   font-size: 0.9375rem;
 }
 .partner-note img { width: 150px; height: auto; }
+/* Desktop: sit under the TMS Networks card (right column of the 2-col grid, gap 24px) */
+@media (min-width: 900px) { .partner-note { margin-left: calc(50% + 12px); } }
 .partner-inline {
   display: flex;
   flex-wrap: wrap;
