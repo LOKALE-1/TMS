@@ -2002,3 +2002,49 @@ body.nav-open .site-header.is-scrolled {
 .theme-group .nav-toggle-bar,
 .theme-group .nav-toggle-bar::before,
 .theme-group .nav-toggle-bar::after { border-radius: 2px; }
+
+/* Division card: TMS Security shows its logo (like TMS Networks) */
+.division-media--logo {
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at center, #0f1a26 0%, #04080d 70%);
+}
+.division-media--logo img { width: auto; height: 68%; object-fit: contain; }
+.division-card:hover .division-media--logo img { transform: none; }
+
+/* Comfast partner mentions */
+.partner-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+.partner-note img { width: 150px; height: auto; }
+.partner-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: 16px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.partner-inline img { width: 120px; height: auto; }
+
+/* Founder portrait on a dark panel with a warm gold tone */
+.founder-frame {
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 35%, rgba(242, 178, 48, 0.22), transparent 70%),
+    linear-gradient(180deg, #151515 0%, #050505 100%);
+}
+.founder-frame img { object-fit: contain; object-position: center bottom; padding-top: 28px; }
+.founder-frame figcaption strong { display: block; font-size: 1.0625rem; }
+.founder-frame figcaption span { color: var(--gold); font-size: 0.875rem; }
+
+/* Wide photo band (TMS Networks "What we do") */
+.frame--banner { aspect-ratio: 21 / 8; margin-bottom: clamp(32px, 4vw, 48px); }
+@media (max-width: 640px) { .frame--banner { aspect-ratio: 16 / 9; } }
+.founder-frame figcaption { padding-left: 40px; }

@@ -8,7 +8,7 @@
 
   /* ---- Contact settings: change these in one place -------------------- */
   var CONTACT = {
-    whatsapp: "27629173660",          // international format, no + or spaces
+    whatsapp: "27605048045",          // international format, no + or spaces
     email: "info@technom.co.za"
   };
 

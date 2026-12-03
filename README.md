@@ -24,7 +24,7 @@ Pages inside a division folder link to shared files with `../` (for example `../
 4. Add it to the enquiry type list on `contact.html` and to `sitemap.xml`.
 
 ## Editing common things
-- **Phone, WhatsApp, email, address, hours** appear in the header (mobile menu), footer and contact page of every HTML file. Use find-and-replace across all files: `062 917 3660`, `+27629173660`, `27629173660`, `info@technom.co.za`.
+- **Phone, WhatsApp, email, address, hours** appear in the header (mobile menu), footer and contact page of every HTML file. Use find-and-replace across all files: `060 504 8045`, `+27605048045`, `27605048045`, `info@technom.co.za`.
 - The enquiry form's WhatsApp number and email are set at the top of `js/main.js` (`CONTACT`).
 - **Themes**: each page's `<body>` has a theme class. `theme-group` (Techno M Services pages) is black, chrome silver and gold from the group logo. `theme-security` is navy-black and gold. `theme-networks` is deep blue and electric blue from the Networks logo. Theme colours are set in the THEMES section of `css/style.css`; shared defaults are in `:root` at the top.
 - **Header logo**: group pages show the Techno M Services logo (on Home it appears once you scroll past the big logo artwork); the Security page shows the TMS Security shield and name; the Networks page shows the TMS Networks logo.
