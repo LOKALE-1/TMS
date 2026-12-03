@@ -1909,3 +1909,64 @@ body.page-home.nav-open .site-header .brand { opacity: 1; pointer-events: auto; 
   .site-header, .wa-float, .site-nav, .map-wrap, .hero-bg { display: none !important; }
   body, .section, .page-hero, .hero { background: #fff; color: #000; }
 }
+
+/* ==========================================================================
+   Fixes and per-brand button shapes
+   ========================================================================== */
+
+/* Mobile menu: the header blur (added after scrolling) would trap the fixed
+   menu panel inside the header, so it is switched off whenever the menu is open. */
+body.nav-open .site-header,
+body.nav-open .site-header.is-scrolled {
+  background: var(--bg) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Accreditation badges: no borders */
+.badge {
+  padding: 0;
+  border: 0;
+  background: none;
+  clip-path: none;
+}
+.footer-accred .badge { padding: 0; }
+.footer-accred .badges { gap: 20px; }
+
+/* Techno M Services: flat, rounded (pill) buttons */
+.theme-group .btn {
+  clip-path: none;
+  border-radius: 999px;
+  box-shadow: none;
+}
+.theme-group .btn--primary { background: var(--gold); color: #120c00; }
+.theme-group .btn--primary:hover { background: #ffffff; color: #000; }
+.theme-group .btn--outline {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.55);
+}
+.theme-group .btn--outline:hover { background: #ffffff; color: #000; box-shadow: inset 0 0 0 1.5px #ffffff; }
+.theme-group .btn--dark:hover { background: var(--gold); color: #120c00; }
+
+/* TMS Networks: flat, slightly rounded rectangular buttons */
+.theme-networks .btn {
+  clip-path: none;
+  border-radius: 6px;
+  box-shadow: none;
+}
+.theme-networks .btn--primary { background: #22b6ec; color: #001521; }
+.theme-networks .btn--primary:hover { background: #ffffff; color: #001521; }
+.theme-networks .btn--outline {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px rgba(111, 211, 247, 0.7);
+}
+.theme-networks .btn--outline:hover { background: #22b6ec; color: #001521; box-shadow: inset 0 0 0 1.5px #22b6ec; }
+
+/* Home hero: office photo behind the logo artwork.
+   The artwork's black background is blended away so the logo sits on the photo. */
+.hero--brand .hero-bg::after {
+  background:
+    linear-gradient(0deg, #000 0%, rgba(0, 0, 0, 0) 35%),
+    rgba(0, 0, 0, 0.62);
+}
+.hero--brand .brand-hero-art img { mix-blend-mode: screen; }
